@@ -1,0 +1,41 @@
+# Shopping List Manager
+
+A desktop billing application developed using Python Tkinter and SQLite.
+
+## Features
+
+- Customer Details
+- Product Entry
+- Shopping Cart
+- Automatic Grand Total
+- Save Bills
+- SQLite Database
+
+## Technologies
+
+- Python
+- Tkinter
+- SQLite3
+
+## How to Run
+
+```bash
+python shopping_list_manager.py
+
+
+---
+
+# Step 5: Open the project folder in VS Code
+
+Open **only** the `Shopping_List_Manager` folder.
+
+---
+
+# Step 6: Initialize Git
+
+Open the terminal inside that folder and run:
+
+```bash
+git init
+git add .
+git commit -m "Initial commit"
