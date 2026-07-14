@@ -20,14 +20,14 @@ A desktop billing application developed using Python Tkinter and SQLite.
 ## How to Run
 
 ```bash
-python shopping_list_manager.py
+python shopping list manager.py
 
 
 ---
 
 # Step 5: Open the project folder in VS Code
 
-Open **only** the `Shopping_List_Manager` folder.
+Open **only** the `Shopping List Manager` folder.
 
 ---
 
