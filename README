@@ -1,8 +1,8 @@
-# Shopping List Manager
+# 🛒 Shopping List Manager
 
 A desktop billing application developed using Python Tkinter and SQLite.
 
-## Features
+## ✨ Features
 
 - Customer Details
 - Product Entry
@@ -11,17 +11,16 @@ A desktop billing application developed using Python Tkinter and SQLite.
 - Save Bills
 - SQLite Database
 
-## Technologies
+## 🛠️ Technologies
 
 - Python
 - Tkinter
 - SQLite3
 
-## How to Run
+## ▶️ How to Run
 
 ```bash
 python shopping list manager.py
-
 
 ---
 
